@@ -1,0 +1,55 @@
+  499  git clone git@github.com:SaranuwatSangsawang/w9.git
+  500  cd w9
+  501  nano validatew-data.sh
+  502  cat validatew-data.sh
+  503  rm validatew-data.sh
+  504  git status
+  505  ls
+  506  ls -a
+  507  nano validate-data.sh
+  508  cat validatew-data.sh
+  509  cat validate-data.sh
+  510  bash validate-data.sh "pearse mccarthy" "0831122334"
+  511  bash validate-data.sh "pearse mccarthy" "08311223344"
+  512  bash validate-data.sh "pearseT mccarthy" "0831122334" 
+  513  mkdir -p .github/workflows
+  514  nano .github/workflows/basictests.yml
+  515  cat .github/workflows/basictests.yml
+  516  git add .
+  517  git commit -m "v1"
+  518  git push origin main 
+  519  git checkout -b test
+  520  nano validate-data.sh
+  521  git add .
+  522  git commit -m "Update name len"
+  523  git push origin test
+  524  nano .github/workflows/basictests.yml
+  525  git add .
+  526  git commit -m "add -test"
+  527  git push origin test
+  528  nano .github/workflows/basictests.yml
+  529  git add .
+  530  git commit -m "Update code 3"
+  531  git push origin test
+  532  git add .#
+  533  git add .
+  534  git coomit -m "max name len20 on main"
+  535  git commit -m "max name len20 on main"
+  536  git add .
+  537  git commit -m "max 20 in main"
+  538  git push origin main 
+  539  git checkout main
+  540  nano .github/workflows/basictests.yml
+  541  git add .
+  542  git commit -m "Update code 3 main"
+  543  git push origin main 
+  544  nano .github/workflows/basictests.yml
+  545  nano validate-data.sh
+  546  git add .
+  547  git commit -m"Update len20 main again"
+  548  git push origin main 
+  549  nano .github/workflows/basictests.yml
+  550  git add .
+  551  git commit -m "Update main again"
+  552  git push origin main 
+  553  history>history.txt
